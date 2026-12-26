@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Şirinçay Baku Lounge — Menyu</title>
+<meta name="description" content="Şirinçay Baku Lounge menyusu: isti yeməklər, saclar, pizzalar, çay setləri və daha çox.">
+<meta name="theme-color" content="#0c1c1a">
+<meta property="og:title" content="Şirinçay Baku Lounge — Menyu">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preload" href="fonts/lora-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <h1><img src="images/logo.webp" alt="Şirinçay — Baku Lounge" width="743" height="218"></h1>
+  <p>Qiymətlər AZN ilə göstərilib</p>
+</header>
+
+<div class="bar">
+  <div class="tools">
+    <a href="#top" class="mini" aria-label="Yuxarı qayıt"><img src="images/logo-icon.webp" alt=""></a>
+    <input type="search" id="q" placeholder="Yemək və ya içki axtar…" aria-label="Menyuda axtar" autocomplete="off">
+  </div>
+  <nav id="nav" aria-label="Menyu bölmələri"></nav>
+</div>
+
+<main id="menu">
+  <noscript><p class="empty">Menyunu görmək üçün brauzerdə JavaScript aktiv olmalıdır.</p></noscript>
+</main>
+<p class="empty" id="empty" hidden>Heç nə tapılmadı.</p>
+
+<footer>
+  <img src="images/logo.webp" alt="" width="743" height="218" loading="lazy">
+  <address id="contact"></address>
+</footer>
+
+<a href="#top" class="up" id="up" aria-label="Yuxarı">↑</a>
+<script src="menu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
